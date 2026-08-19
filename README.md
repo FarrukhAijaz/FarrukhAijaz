@@ -25,11 +25,11 @@ AUTOSAR Classic, model-based development, ISO 26262 / ASPICE workflows, telemati
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[SentinelIQ](TODO-repo-link)** | Multi-agent competitive-intelligence platform: autonomous collection, cross-source validation, report generation. Production-style RAG with semantic chunking, hybrid retrieval, cross-encoder reranking and confidence-based validation. | Python · n8n · Qdrant · PostgreSQL · Ollama · Docker |
+| **[SentinelIQ](https://github.com/FarrukhAijaz/SentinelIQ)** | Multi-agent competitive-intelligence platform: autonomous collection, cross-source validation, report generation. Production-style RAG with semantic chunking, hybrid retrieval, cross-encoder reranking and confidence-based validation. | Python · n8n · Qdrant · PostgreSQL · Ollama · Docker |
 | **[GraphMind](TODO-repo-link)** | GraphRAG system fusing a Neo4j knowledge graph with vector search to answer **multi-hop** questions that flat vector RAG gets wrong. LLM-based entity/relation extraction, confidence-driven graph updates. | Python · Neo4j · Qdrant · GraphRAG · Docker |
 | **[EvalForge](TODO-repo-link)** | Evaluation & observability harness for LLM apps — RAGAS metrics, LLM-as-a-Judge, golden-dataset regression testing, and GitHub Actions gating so every prompt change is scored before merge. **CI for prompts.** | Python · RAGAS · Langfuse · GitHub Actions |
 | **[DataOracle](TODO-repo-link)** | Self-correcting text-to-SQL analytics agent. Schema-aware RAG keeps prompts inside the context budget; execute→inspect→repair loops plus read-only sandboxing. | Python · PostgreSQL · Qdrant · n8n |
-| **[AuditPilot](TODO-repo-link)** | Agentic compliance auditor: parent-document retrieval, contradiction retrieval, citation-grounded evidence and human-in-the-loop approval. | Python · n8n · Qdrant · RAG |
+| **[AuditPilot](https://github.com/FarrukhAijaz/AuditPilot)** | Agentic compliance auditor: parent-document retrieval, contradiction retrieval, citation-grounded evidence and human-in-the-loop approval. | Python · n8n · Qdrant · RAG |
 | **[ReconBridge](TODO-repo-link)** | Multi-source data reconciliation combining vector similarity, deterministic business rules and HITL conflict review for safe partial automation. | Python · PostgreSQL · Qdrant · Docker |
 
 <!-- TODO: add a headline metric to each row once EvalForge has been run against them —
