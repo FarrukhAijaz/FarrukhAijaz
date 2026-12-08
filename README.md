@@ -1,97 +1,143 @@
 # Hi, I'm Farrukh 👋
 
-**AI / Applied AI Engineer** — LLM, RAG & agentic systems · Embedded & automotive software
+**Software Engineer · Backend & Full-Stack Development · AI Applications & Multi-Agent Systems**
 
-I build LLM applications that actually hold up outside a notebook — retrieval that returns the right chunk, agents that fail safely, and evals that catch regressions before merge. My day job is production **ADAS/AD and connectivity software** in automotive, so I think about latency budgets, determinism and failure modes by default.
+I build software that solves real-world problems — from backend services and full-stack applications to AI-powered workflows and developer automation.
 
-Currently pursuing an **M.S. in Electrical & Electronics Engineering (AI, Robotics & Control)** at METU, Ankara.
+My work spans **Python, JavaScript/TypeScript, C/C++, React, Next.js, Node.js, and PostgreSQL**, with a particular interest in building reliable, modular systems that go beyond prototypes.
+
+Currently working at **Ford Otosan**, developing production ADAS/AD and connectivity software while building automation tools that have reduced development and verification cycle time by **95%**, adopted by 50+ engineers across 20+ teams.
+
+Pursuing an **M.S. in Electrical & Electronics Engineering (Artificial Intelligence, Robotics & Control Systems)** at Middle East Technical University (METU), Ankara.
 
 ---
 
 ## 🔭 What I work on
 
-**Applied AI / LLM systems** — *what I ship today*
-Retrieval-Augmented Generation (RAG), GraphRAG, multi-agent orchestration, hybrid search + reranking, tool calling, structured output & guardrails, LLM evaluation and observability.
+**Backend & Full-Stack Development**
 
-**Edge & on-device AI** — *where my embedded background compounds*
-Model compression (quantisation, pruning, distillation), on-device inference on constrained hardware, NPU/DSP-aware optimisation, and the Python→C++ deployment path.
+Building REST APIs, backend services, desktop applications, and responsive web applications. Experienced with React, Next.js, Node.js, Express, FastAPI, Electron, and PostgreSQL.
 
-**Automotive & control** — *the foundation*
-AUTOSAR Classic, model-based development, ISO 26262 / ASPICE workflows, telematics, CAN/UDS, ROS 2, MPC and path planning.
+**AI Applications & Multi-Agent Systems**
+
+Developing Retrieval-Augmented Generation (RAG), multi-agent orchestration, document intelligence, AI-assisted engineering workflows, tool integration through MCP, and human-in-the-loop systems.
+
+**Developer Automation & Engineering Tools**
+
+Automating engineering workflows, building internal developer platforms, integrating MATLAB/Simulink tooling, and developing automated testing and verification pipelines.
+
+**Embedded & Automotive Software**
+
+Production automotive software development, AUTOSAR Classic, model-based development, ISO 26262, ASPICE, CAN/UDS, MQTT, XCP, real-time control, and robotics.
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Featured Projects
 
-| Project | What it does | Stack |
+| Project | Description | Technologies |
 |---|---|---|
-| **[SentinelIQ](https://github.com/FarrukhAijaz/SentinelIQ)** | Multi-agent competitive-intelligence platform: autonomous collection, cross-source validation, report generation. Production-style RAG with semantic chunking, hybrid retrieval, cross-encoder reranking and confidence-based validation. | Python · n8n · Qdrant · PostgreSQL · Ollama · Docker |
-| **[GraphMind](TODO-repo-link)** | GraphRAG system fusing a Neo4j knowledge graph with vector search to answer **multi-hop** questions that flat vector RAG gets wrong. LLM-based entity/relation extraction, confidence-driven graph updates. | Python · Neo4j · Qdrant · GraphRAG · Docker |
-| **[EvalForge](TODO-repo-link)** | Evaluation & observability harness for LLM apps — RAGAS metrics, LLM-as-a-Judge, golden-dataset regression testing, and GitHub Actions gating so every prompt change is scored before merge. **CI for prompts.** | Python · RAGAS · Langfuse · GitHub Actions |
-| **[DataOracle](TODO-repo-link)** | Self-correcting text-to-SQL analytics agent. Schema-aware RAG keeps prompts inside the context budget; execute→inspect→repair loops plus read-only sandboxing. | Python · PostgreSQL · Qdrant · n8n |
-| **[AuditPilot](https://github.com/FarrukhAijaz/AuditPilot)** | Agentic compliance auditor: parent-document retrieval, contradiction retrieval, citation-grounded evidence and human-in-the-loop approval. | Python · n8n · Qdrant · RAG |
-| **[ReconBridge](TODO-repo-link)** | Multi-source data reconciliation combining vector similarity, deterministic business rules and HITL conflict review for safe partial automation. | Python · PostgreSQL · Qdrant · Docker |
-
-<!-- TODO: add a headline metric to each row once EvalForge has been run against them —
-     e.g. recall@5, p95 latency, cost/query, multi-hop accuracy delta, execution accuracy.
-     Numbers are the single biggest credibility upgrade available here. -->
-
-**🚧 In progress — EdgeMind:** on-device LLM/VLM inference on embedded hardware. Quantised (INT8/INT4) inference on a single-board target, benchmarked in tokens/sec, RAM and watts against cloud inference, exposed as a service to a CAN-connected diagnostic assistant. *`llama.cpp` · ONNX Runtime · TensorRT · C++ · Jetson/RPi*
-
-### Embedded, robotics & control
-
-- **[MPC Lane Keeping & Obstacle Avoidance](https://github.com/FarrukhAijaz/MPC-Lane-Keeping-And-Obstacle-Avoidance)** — Model Predictive Control with modelled environmental disturbances; ~40% reduction in corrective steering effort.
-- **[3D Mapping with 2D LiDAR](https://github.com/FarrukhAijaz/3D-Mapping-using-2d-LiDAR)** — ROS 2 pipeline reaching 99% mapping accuracy and 90% navigation success against static, negative and dynamic obstacles.
-- **[RISC-V RV32I Core](https://github.com/FarrukhAijaz/RISCV-RV32I-Architecture)** · **[ARM Processor Designs](https://github.com/FarrukhAijaz/Single-Cycle-Multi-Cycle-and-Pipeline-ARM-Based-Processor-Design)** · **[VGA on FPGA](https://github.com/FarrukhAijaz/VGA-Interface-Design-on-FPGA)** · **[ARM Assembly LED Driver](https://github.com/FarrukhAijaz/LED-Drive-Based-System-using-TM4CGH123-MCU)** — Verilog/VHDL and bare-metal work.
+| [FARRUKH](https://github.com/FarrukhAijaz/FARRUKH) | **Fast Automated Restaurant and Retail Kitchen Hub.** An Electron/React desktop POS prototype for table management, order processing, billing, and kitchen thermal printing, with a companion waiter application. | JavaScript · React · Electron · Node.js · Express · Tailwind CSS |
+| [MorPankh Website](https://github.com/FarrukhAijaz/MorPankh_Website) · [Live Website](https://morpankh-restaurant.netlify.app/) | Customer-facing restaurant website used daily by customers. Features categorized menus, individual dish pages, daily selections, and responsive layouts. | TypeScript · Next.js · React · Tailwind CSS · Framer Motion |
+| [RASP](https://github.com/FarrukhAijaz/RASP) | **Multi-Agent Engineering Automation.** A requirements-to-AUTOSAR Simulink pipeline coordinating ten specialist agents, with deterministic orchestration, isolated Git workspaces, evidence gates, and automated verification. | Bash · Node.js · MATLAB/Simulink · MCP |
+| [AuditPilot](https://github.com/FarrukhAijaz/AuditPilot) | AI-assisted policy and compliance auditing using RAG, document ingestion, evidence-grounded reporting, resumable audit runs, and human review of escalated findings. | Python · PostgreSQL · Qdrant · Ollama · Docker · pytest |
+| [Simulink Interactive Testing](https://github.com/FarrukhAijaz/Simulink-Interactive-Testing) | Web-based Simulink testing environment with model uploads, interface analysis, browser-based test scenario editing, MATLAB execution, and downloadable test results. | Python · React · FastAPI · MATLAB/Simulink · Docker |
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-**Embedded Software Engineer — ADAS/AD & Connectivity** · Ford Otosan · Dec 2024–Present
-Software component architectures and mode managers for adaptive cruise, lane-centring and speed-assist features. Built internal model-based verification tooling that cut development and verification cycle time by ~95% through automated architecture generation, static analysis and CI/CD-driven code generation. Now working across telematics — MQTT, cellular control, diagnostics — and owning requirements engineering and formal reviews across the V-cycle.
+**Software Engineer — ADAS/AD & Connectivity (TCU)**
 
-**Embedded Software Engineer, R&D — Power Electronics & Motor Control** · Beko Global · Apr 2023–Mar 2024
-Real-time motor control in C for inverter platforms (+15% reliability, −20% debug time). Field-Oriented Control with field weakening for BLDC motors in MATLAB/Simulink — 30% higher efficiency at high RPM.
+*Ford Otosan · Ankara, Turkey · December 2024 – Present*
+
+Developing production automotive software across ADAS/AD and telematics systems.
+
+Built and deployed internal developer automation tooling that reduced model-based development and verification cycle time by **95%**, with adoption by **50+ engineers across 20+ teams**.
+
+Designed modular AUTOSAR Classic software components, interfaces, and mode managers for adaptive cruise control and intelligent speed-assistance features.
+
+Introduced a nested-function architecture pattern to improve software unit testability and defect isolation.
+
+Owned software requirements engineering and formal technical reviews across the V-cycle, maintaining requirements traceability through Codebeamer.
+
+Delivered connectivity software for MQTT messaging, cellular control, and diagnostics. Implemented XCP calibration and diagnostic logging using CANoe/CANape.
+
+**Embedded Software Engineer — R&D, Power Electronics & Motor Control**
+
+*Beko Global · Eskişehir, Turkey · April 2023 – March 2024*
+
+Developed and optimised real-time motor control algorithms in C for inverter platforms, improving reliability by **15%** and reducing debugging time by **20%**.
+
+Implemented Field-Oriented Control (FOC) with field weakening for BLDC motors using MATLAB/Simulink, achieving **30% higher efficiency at high RPM**.
 
 ---
 
-## 🛠️ Tech stack
+## 🎓 Education
 
-**Building with**
-`Python` `C` `C++` `Embedded C` `SQL` · `LangChain` `LangGraph` `n8n` `Ollama` `FastAPI` · `Qdrant` `pgvector` `Neo4j` `PostgreSQL` · `RAGAS` `Langfuse` · `Docker` `Git` `GitHub Actions` `Azure DevOps` `Linux` · `MATLAB/Simulink` `ROS 2` `AUTOSAR Classic` `FreeRTOS` `CAN/UDS`
+**Middle East Technical University (METU)**
 
-**Exploring**
-`PyTorch` `Hugging Face` `LoRA/QLoRA fine-tuning` · `TensorFlow Lite Micro` `CMSIS-NN` `ONNX Runtime` `TensorRT` · `Kubernetes` `AWS Bedrock / Azure AI` · NPU & DSP architectures
+M.S. in Electrical & Electronics Engineering · February 2026 – Present
 
-<!-- TODO: move anything you can defend in an interview up to "Building with".
-     Anything you can't should stay in "Exploring" — an inconsistency between this
-     list and your CV is the first thing a sharp interviewer will probe. -->
+Specialisation: Artificial Intelligence, Robotics and Control Systems.
+
+**Middle East Technical University (METU)**
+
+B.S. in Electrical & Electronics Engineering · September 2019 – June 2024
+
+Specialisation: Embedded Systems, Computer Architecture and Control Systems.
 
 ---
 
-## 🤝 Open to collaborating on
+## 🛠️ Technical Skills
 
-- Open-source **RAG / agent tooling** — retrieval quality, evaluation harnesses, observability
-- **Edge AI & TinyML** for automotive or industrial use cases
-- **Embedded deployment tooling** — improving the Python/PyTorch → C++ target workflow
-- **ADAS/AD** middleware and perception pipelines
+**Programming Languages**
 
-## 📫 Reach me
+`Python` `JavaScript` `TypeScript` `C` `C++` `Embedded C` `SQL` `MATLAB` `Bash`
 
-[Email](mailto:farrukhajaz1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/syed-muhammad-farrukh-aijaz-289b72175/) · Ankara, Turkey
+**Web & Application Development**
 
-<!--
-NOTES TO SELF — do not publish these, they're HTML comments so they stay invisible, but tidy up anyway.
+`React` `Next.js` `Node.js` `Express` `FastAPI` `Electron` `Tailwind CSS` `REST APIs`
 
-1. REPO LINKS: replace every TODO-repo-link. If the AI repos are private, make at least
-   three public — a CV pointing at a profile with no AI work is worse than no link.
-2. PIN SIX REPOS, ordered for the roles you're targeting. Set the About blurb + topics
-   on each; GitHub search indexes them.
-3. PER PINNED REPO: Mermaid architecture diagram, results table with real numbers,
-   demo GIF, "design decisions & trade-offs" section, working `docker compose up`.
-4. CONFIDENTIALITY: this file deliberately contains NO internal programme codenames,
-   feature names or module names. Keep it that way here, in repo READMEs, and in
-   commit messages. Drop the 95% figure if you'd rather not publish it at all.
-5. Keep the stack list in sync with the CV.
--->
+**AI & Automation**
+
+`RAG` `Multi-Agent Systems` `MCP` `Ollama` `n8n` `Document Intelligence` `Human-in-the-Loop Workflows`
+
+**Databases**
+
+`PostgreSQL` `Qdrant` `lowdb`
+
+**Software Engineering & DevOps**
+
+`Git` `Docker Compose` `Azure DevOps CI/CD` `Linux` `pytest` `Automated Testing` `Modular Architecture`
+
+**Automotive & Embedded Systems**
+
+`AUTOSAR Classic` `ISO 26262` `ASPICE` `CAN/UDS` `MQTT` `XCP` `Polyspace` `MATLAB/Simulink` `Simulink Test` `Codebeamer`
+
+---
+
+## 🏆 Certifications & Achievements
+
+**AUTOSAR Classic Certification**
+
+**Advanced Linux Programming** — Coursera
+
+**2nd Place** — European BEST Engineering Competition (EBEC), Case Study Category, 2022.
+
+---
+
+## 🤝 Open to Collaborating On
+
+Backend and full-stack software development, AI-powered applications, RAG and multi-agent systems, developer automation tooling, embedded software, and automotive engineering.
+
+Interested in collaborating on practical open-source projects and building software that makes a measurable difference.
+
+---
+
+## 📫 Let's Connect
+
+[GitHub](https://github.com/FarrukhAijaz) · [LinkedIn](https://www.linkedin.com/in/syed-muhammad-farrukh-aijaz-289b72175/) · [Email](mailto:farrukhajaz1@gmail.com)
+
+📍 Ankara, Turkey
+
+**Languages:** English (Fluent) · Urdu (Native) · Turkish (A2)
