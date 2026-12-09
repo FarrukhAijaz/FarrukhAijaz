@@ -1,143 +1,135 @@
 # Hi, I'm Farrukh 👋
 
-**Software Engineer · Backend & Full-Stack Development · AI Applications & Multi-Agent Systems**
+**Software Engineer | Backend & Full-Stack Development | AI Applications & Multi-Agent Systems**
 
-I build software that solves real-world problems — from backend services and full-stack applications to AI-powered workflows and developer automation.
+I build software for real users and practical engineering problems: customer-facing websites, restaurant operations tools, AI-assisted document workflows, and developer automation. My work spans **Python, JavaScript/TypeScript, C/C++, React, Next.js, and Node.js**.
 
-My work spans **Python, JavaScript/TypeScript, C/C++, React, Next.js, Node.js, and PostgreSQL**, with a particular interest in building reliable, modular systems that go beyond prototypes.
+At **Ford Otosan**, I develop automotive software and engineering tools, with a focus on modular architecture, automated verification, requirements traceability, and CI/CD. I bring that same emphasis on reliability and maintainability to my web, backend, and AI projects.
 
-Currently working at **Ford Otosan**, developing production ADAS/AD and connectivity software while building automation tools that have reduced development and verification cycle time by **95%**, adopted by 50+ engineers across 20+ teams.
+I'm pursuing an **M.S. in Electrical & Electronics Engineering at Middle East Technical University (METU)**, focusing on AI, robotics, and control systems.
 
-Pursuing an **M.S. in Electrical & Electronics Engineering (Artificial Intelligence, Robotics & Control Systems)** at Middle East Technical University (METU), Ankara.
-
----
-
-## 🔭 What I work on
-
-**Backend & Full-Stack Development**
-
-Building REST APIs, backend services, desktop applications, and responsive web applications. Experienced with React, Next.js, Node.js, Express, FastAPI, Electron, and PostgreSQL.
-
-**AI Applications & Multi-Agent Systems**
-
-Developing Retrieval-Augmented Generation (RAG), multi-agent orchestration, document intelligence, AI-assisted engineering workflows, tool integration through MCP, and human-in-the-loop systems.
-
-**Developer Automation & Engineering Tools**
-
-Automating engineering workflows, building internal developer platforms, integrating MATLAB/Simulink tooling, and developing automated testing and verification pipelines.
-
-**Embedded & Automotive Software**
-
-Production automotive software development, AUTOSAR Classic, model-based development, ISO 26262, ASPICE, CAN/UDS, MQTT, XCP, real-time control, and robotics.
+**Open to remote software developer roles**, particularly backend, full-stack, and AI application development.
 
 ---
 
-## 🚀 Featured Projects
+## Software Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [FARRUKH](https://github.com/FarrukhAijaz/FARRUKH) | **Fast Automated Restaurant and Retail Kitchen Hub.** An Electron/React desktop POS prototype for table management, order processing, billing, and kitchen thermal printing, with a companion waiter application. | JavaScript · React · Electron · Node.js · Express · Tailwind CSS |
-| [MorPankh Website](https://github.com/FarrukhAijaz/MorPankh_Website) · [Live Website](https://morpankh-restaurant.netlify.app/) | Customer-facing restaurant website used daily by customers. Features categorized menus, individual dish pages, daily selections, and responsive layouts. | TypeScript · Next.js · React · Tailwind CSS · Framer Motion |
-| [RASP](https://github.com/FarrukhAijaz/RASP) | **Multi-Agent Engineering Automation.** A requirements-to-AUTOSAR Simulink pipeline coordinating ten specialist agents, with deterministic orchestration, isolated Git workspaces, evidence gates, and automated verification. | Bash · Node.js · MATLAB/Simulink · MCP |
-| [AuditPilot](https://github.com/FarrukhAijaz/AuditPilot) | AI-assisted policy and compliance auditing using RAG, document ingestion, evidence-grounded reporting, resumable audit runs, and human review of escalated findings. | Python · PostgreSQL · Qdrant · Ollama · Docker · pytest |
-| [Simulink Interactive Testing](https://github.com/FarrukhAijaz/Simulink-Interactive-Testing) | Web-based Simulink testing environment with model uploads, interface analysis, browser-based test scenario editing, MATLAB execution, and downloadable test results. | Python · React · FastAPI · MATLAB/Simulink · Docker |
+### [FARRUKH — Fast Automated Restaurant and Retail Kitchen Hub](https://github.com/FarrukhAijaz/FARRUKH)
+**Desktop & backend application · Prototype**
 
----
+A restaurant operations prototype connecting table and order management, billing, and kitchen receipt printing. Built an Electron/React desktop interface with an Express backend, local JSON persistence, and a companion waiter application.
 
-## 💼 Professional Experience
+**Stack:** JavaScript · React · Electron · Node.js · Express · lowdb · Tailwind CSS
 
-**Software Engineer — ADAS/AD & Connectivity (TCU)**
+### [Simulink Interactive Testing — Interactive Web-Based Testing](https://github.com/FarrukhAijaz/Simulink-Interactive-Testing)
+**Full-stack developer tool · React & Python API**
 
-*Ford Otosan · Ankara, Turkey · December 2024 – Present*
+Built a web application for uploading Simulink models, analyzing model interfaces, editing test scenarios in the browser, and launching test runs. Integrated MATLAB execution with job-status polling, reruns, and downloadable test results. Supports containerized deployment with a host-side MATLAB service.
 
-Developing production automotive software across ADAS/AD and telematics systems.
+**Stack:** Python · React · FastAPI · REST APIs · MATLAB/Simulink · Docker Compose
 
-Built and deployed internal developer automation tooling that reduced model-based development and verification cycle time by **95%**, with adoption by **50+ engineers across 20+ teams**.
+### [MorPankh — Restaurant Website](https://github.com/FarrukhAijaz/MorPankh_Website)
+**Customer-facing web application · Used daily by restaurant customers**
 
-Designed modular AUTOSAR Classic software components, interfaces, and mode managers for adaptive cruise control and intelligent speed-assistance features.
+Built a restaurant website with menu categories, individual dish pages, daily selections, and restaurant information. Uses reusable React components, responsive layouts, and Next.js image optimization to present the menu across screen sizes.
 
-Introduced a nested-function architecture pattern to improve software unit testability and defect isolation.
+**Stack:** TypeScript · Next.js · React · Tailwind CSS · Framer Motion
 
-Owned software requirements engineering and formal technical reviews across the V-cycle, maintaining requirements traceability through Codebeamer.
+### [RASP — Requirements-to-AUTOSAR Simulink Pipeline](https://github.com/FarrukhAijaz/RASP)
+**Multi-agent engineering automation · End-to-end workflow executed in development**
 
-Delivered connectivity software for MQTT messaging, cellular control, and diagnostics. Implemented XCP calibration and diagnostic logging using CANoe/CANape.
+Developed a multi-agent framework coordinating ten specialist roles across a staged requirements-to-model workflow. A deterministic supervisor manages isolated Git workspaces, stage contracts, evidence gates, and checkpoints; specialists use MATLAB tooling through MCP. The workflow covers requirements processing, model construction, verification, code generation, and output packaging.
 
-**Embedded Software Engineer — R&D, Power Electronics & Motor Control**
+**Stack:** Bash · Node.js · MATLAB/Simulink · Git · MCP · VS Code custom agents
 
-*Beko Global · Eskişehir, Turkey · April 2023 – March 2024*
+### [AuditPilot — AI-Assisted Policy & Compliance Auditing](https://github.com/FarrukhAijaz/AuditPilot)
+**Python backend & RAG application**
 
-Developed and optimised real-time motor control algorithms in C for inverter platforms, improving reliability by **15%** and reducing debugging time by **20%**.
+Built a document-auditing workflow that evaluates policy documents against regulatory controls and produces reports with cited evidence and remediation suggestions. Includes document ingestion, retrieval, resumable audit runs, human review of escalated findings, and unit/integration tests.
 
-Implemented Field-Oriented Control (FOC) with field weakening for BLDC motors using MATLAB/Simulink, achieving **30% higher efficiency at high RPM**.
+**Stack:** Python · PostgreSQL · Qdrant · Ollama · Docker Compose · pytest
 
----
+### [SentinelIQ — Competitive Intelligence Workflows](https://github.com/FarrukhAijaz/SentinelIQ)
+**AI-oriented workflow automation**
 
-## 🎓 Education
+Developed competitor-monitoring workflows using n8n and PostgreSQL. Implemented stable content hashing and change-detection gates to skip unchanged pricing data and avoid duplicate run records. The repository also documents the broader multi-agent intelligence architecture.
 
-**Middle East Technical University (METU)**
+**Stack:** n8n · JavaScript · PostgreSQL · Qdrant · Ollama · Docker Compose
 
-M.S. in Electrical & Electronics Engineering · February 2026 – Present
+### [MPC Lane Keeping & Obstacle Avoidance](https://github.com/FarrukhAijaz/MPC-Lane-Keeping-And-Obstacle-Avoidance)
+**Model Predictive Control · University project**
 
-Specialisation: Artificial Intelligence, Robotics and Control Systems.
+Designed model predictive control for lane keeping and obstacle avoidance on low-curvature roads, with environmental disturbances modelled for robustness.
 
-**Middle East Technical University (METU)**
+**Stack:** MATLAB/Simulink
 
-B.S. in Electrical & Electronics Engineering · September 2019 – June 2024
+### [3D Mapping with 2D LiDAR](https://github.com/FarrukhAijaz/3D-Mapping-using-2d-LiDAR)
+**Robotics mapping pipeline · University project**
 
-Specialisation: Embedded Systems, Computer Architecture and Control Systems.
+Built a ROS 2 pipeline generating PointCloud2 messages from 2D LiDAR data for 3D visualization with RViz and mapping tools.
 
----
+**Stack:** Python · ROS 2 · RViz
 
-## 🛠️ Technical Skills
+### [LED Driver System](https://github.com/FarrukhAijaz/LED-Drive-Based-System-using-TM4CGH123-MCU)
+**Sensor-based microcontroller application · University project**
 
-**Programming Languages**
+Implemented sensor-driven LED control on a TM4C123 microcontroller using ARM Assembly and C, with I2C, SPI, and UART device interfacing.
 
-`Python` `JavaScript` `TypeScript` `C` `C++` `Embedded C` `SQL` `MATLAB` `Bash`
+**Stack:** C · ARM Assembly · TM4C123
 
-**Web & Application Development**
+### [VGA Interface on FPGA](https://github.com/FarrukhAijaz/VGA-Interface-Design-on-FPGA)
+**Display interface design · University project**
 
-`React` `Next.js` `Node.js` `Express` `FastAPI` `Electron` `Tailwind CSS` `REST APIs`
+Developed an FPGA-based VGA interface for display output.
 
-**AI & Automation**
+**Stack:** VHDL · FPGA
 
-`RAG` `Multi-Agent Systems` `MCP` `Ollama` `n8n` `Document Intelligence` `Human-in-the-Loop Workflows`
+### [RISC-V RV32I Core](https://github.com/FarrukhAijaz/RISCV-RV32I-Architecture)
+**Processor architecture · University project**
 
-**Databases**
+Implemented a 32-bit RISC-V RV32I processor architecture with datapath, controller, and testbench.
 
-`PostgreSQL` `Qdrant` `lowdb`
+**Stack:** Verilog
 
-**Software Engineering & DevOps**
+### [ARM Processor Designs](https://github.com/FarrukhAijaz/Single-Cycle-Multi-Cycle-and-Pipeline-ARM-Based-Processor-Design)
+**Single-cycle, multi-cycle & pipelined architectures · University project**
 
-`Git` `Docker Compose` `Azure DevOps CI/CD` `Linux` `pytest` `Automated Testing` `Modular Architecture`
+Implemented 32-bit ARM processor architectures with datapath, controller, and hazard-handling logic.
 
-**Automotive & Embedded Systems**
-
-`AUTOSAR Classic` `ISO 26262` `ASPICE` `CAN/UDS` `MQTT` `XCP` `Polyspace` `MATLAB/Simulink` `Simulink Test` `Codebeamer`
-
----
-
-## 🏆 Certifications & Achievements
-
-**AUTOSAR Classic Certification**
-
-**Advanced Linux Programming** — Coursera
-
-**2nd Place** — European BEST Engineering Competition (EBEC), Case Study Category, 2022.
+**Stack:** Verilog
 
 ---
 
-## 🤝 Open to Collaborating On
+## Professional experience
 
-Backend and full-stack software development, AI-powered applications, RAG and multi-agent systems, developer automation tooling, embedded software, and automotive engineering.
+### Ford Otosan
+**Embedded Software Engineer — ADAS/AD & Connectivity · Dec 2024–Present**
 
-Interested in collaborating on practical open-source projects and building software that makes a measurable difference.
+- Design modular software components, interfaces, and mode-management logic for automotive driver-assistance systems.
+- Built internal automation for model-based architecture generation, static analysis, verification, and CI/CD-driven code generation, reducing development and verification cycle time by **95%**; adopted by **50+ engineers across 20+ teams**.
+- Contribute to connectivity software, diagnostics, requirements engineering, and cross-team technical reviews.
+
+### Beko Global
+**Embedded Software Engineer, R&D — Power Electronics & Motor Control · Apr 2023–Mar 2024**
+
+- Developed real-time control software in C for inverter and motor-control applications, improving reliability by **15%** and reducing debugging time by **20%**.
+- Implemented BLDC field-oriented control with field weakening in MATLAB/Simulink, achieving **30% higher efficiency** at high RPM.
 
 ---
 
-## 📫 Let's Connect
+## Technical skills
 
-[GitHub](https://github.com/FarrukhAijaz) · [LinkedIn](https://www.linkedin.com/in/syed-muhammad-farrukh-aijaz-289b72175/) · [Email](mailto:farrukhajaz1@gmail.com)
+- **Languages:** Python, JavaScript, TypeScript, C, C++, SQL, MATLAB, Bash
+- **Web & applications:** React, Next.js, Node.js, Express, FastAPI, Electron, Tailwind CSS, REST APIs
+- **AI applications:** RAG, document ingestion and retrieval, multi-agent workflows, Ollama, n8n, MCP, human-in-the-loop review
+- **Data:** PostgreSQL, Qdrant, lowdb
+- **Engineering & delivery:** Modular architecture, interface design, automated testing, pytest, Git, Docker Compose, Azure DevOps CI/CD, Linux
+- **Additional domain experience:** MATLAB/Simulink, AUTOSAR Classic, CAN/UDS, automotive verification and requirements traceability
 
-📍 Ankara, Turkey
+---
 
-**Languages:** English (Fluent) · Urdu (Native) · Turkish (A2)
+## Let's connect
+
+I'm interested in building maintainable backend services, useful web applications, AI-enabled products, and developer tools with remote teams.
+
+[GitHub](https://github.com/FarrukhAijaz) · [LinkedIn](https://www.linkedin.com/in/syed-muhammad-farrukh-aijaz-289b72175/) · [Email](mailto:farrukhajaz1@gmail.com) · Ankara, Turkey
